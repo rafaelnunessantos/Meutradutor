@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tradutor Web</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="translator-container">
+        <div class="translator-header">
+            <h1>🌍 Tradutor Web</h1>
+            <p>Traduza textos facilmente entre idiomas</p>
+        </div>
+        
+        <div class="language-selector">
+            <div class="language-box">
+                <label for="sourceLang">De:</label>
+                <select id="sourceLang">
+                    <option value="pt">Português</option>
+                    <option value="en" selected>Inglês</option>
+                    <option value="es">Espanhol</option>
+                    <option value="fr">Francês</option>
+                    <option value="de">Alemão</option>
+                    <option value="it">Italiano</option>
+                    <option value="ja">Japonês</option>
+                    <option value="zh">Chinês</option>
+                    <option value="ru">Russo</option>
+                    <option value="ar">Árabe</option>
+                </select>
+            </div>
+            
+            <button class="swap-btn" id="swapBtn" title="Trocar idiomas">⇄</button>
+            
+            <div class="language-box">
+                <label for="targetLang">Para:</label>
+                <select id="targetLang">
+                    <option value="pt" selected>Português</option>
+                    <option value="en">Inglês</option>
+                    <option value="es">Espanhol</option>
+                    <option value="fr">Francês</option>
+                    <option value="de">Alemão</option>
+                    <option value="it">Italiano</option>
+                    <option value="ja">Japonês</option>
+                    <option value="zh">Chinês</option>
+                    <option value="ru">Russo</option>
+                    <option value="ar">Árabe</option>
+                </select>
+            </div>
+        </div>
+        
+        <div class="text-container">
+            <div class="text-box">
+                <textarea id="sourceText" placeholder="Digite o texto para traduzir..."></textarea>
+                <button class="clear-btn" id="clearSource" title="Limpar">✕</button>
+            </div>
+            
+            <div class="text-box">
+                <textarea id="targetText" placeholder="Tradução aparecerá aqui..." readonly></textarea>
+                <button class="copy-btn" id="copyBtn" title="Copiar tradução">📋</button>
+            </div>
+        </div>
+        
+        <button class="translate-btn" id="translateBtn">
+            <span class="btn-text">Traduzir</span>
+            <span class="btn-icon">→</span>
+        </button>
+        
+        <div class="status-message" id="statusMessage"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
